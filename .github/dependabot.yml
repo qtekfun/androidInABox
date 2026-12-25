@@ -1,0 +1,16 @@
+# Dependabot keeps the dependencies up to date: one grouped pull request per ecosystem.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 4
+    cooldown:
+      default-days: 1
+    commit-message:
+      prefix: ci
+    groups:
+      github-actions:
+        patterns: ["*"]
