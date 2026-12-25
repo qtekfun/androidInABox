@@ -5,7 +5,7 @@ name: release
 # - tag v*       → release
 on:
   push:
-    branches: [main]
+    branches: [master]
     tags: ['v*']
     # Documentation alone does not produce a new build
     paths-ignore:
